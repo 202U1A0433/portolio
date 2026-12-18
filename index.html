@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devasani Bindu | Portfolio</title>
+  <style>
+    /* === Global === */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", Arial, sans-serif; }
+    body { background: #f4f6f9; color: #333; line-height: 1.6; scroll-behavior: smooth; }
+
+    /* === Header === */
+    header {
+      background: linear-gradient(135deg, #4f46e5, #6a5acd);
+      color: #fff; text-align: center;
+      padding: 2rem 1rem; box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    header h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    header p { font-size: 1.2rem; opacity: 0.9; }
+
+    /* === Section Base === */
+    section { padding: 3rem 1.5rem; max-width: 1000px; margin: auto; }
+    h2 { text-align: center; color: #4f46e5; margin-bottom: 1.5rem; font-size: 2rem; }
+
+    .card {
+      background: #fff; padding: 2rem; border-radius: 14px;
+      margin: 1.5rem 0; box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.15); }
+
+    /* === Home Section === */
+    #home .card { text-align: center; background: linear-gradient(135deg, #6a5acd, #4f46e5); color: #fff; }
+    #home h2 { color: #ffd700; }
+
+    /* === Profile Summary === */
+    #about .card { border-left: 6px solid #4f46e5; }
+
+    /* === Skills === */
+    .tags { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .tag {
+      background: #4f46e5; color: #fff;
+      padding: 8px 16px; border-radius: 25px; font-size: 0.95rem; font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* === Education === */
+    #education .card { border-left: 6px solid #6a5acd; }
+
+    /* === Projects === */
+    #projects .card { border-left: 6px solid #ff9800; }
+    #projects h3 { color: #ff9800; margin-bottom: 0.5rem; }
+
+    /* === Internships === */
+    #internships .card { border-left: 6px solid #009688; }
+
+    /* === Overview/Description === */
+    #overview .card { border-left: 6px solid #2196f3; }
+
+    /* === Contact === */
+    #contact .card { border-left: 6px solid #4f46e5; }
+    .contact p { margin: 10px 0; }
+    .contact a { color: #4f46e5; font-weight: bold; }
+
+    /* === Footer === */
+    footer { background: #4f46e5; color: #fff; text-align: center; padding: 1rem; margin-top: 3rem; border-radius: 12px 12px 0 0; }
+
+    /* === Scroll Animation === */
+    .fade { opacity: 0; transform: translateY(30px); transition: 0.8s ease-in-out; }
+    .fade.show { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+
+  <!-- === Header/Home === -->
+  <header>
+    <h1>Devasani Bindu</h1>
+    <p>Aspiring Full Stack Developer | Passion for Building Interactive Applications 🚀</p>
+  </header>
+
+  <!-- === Home Section === -->
+  <section id="home" class="fade">
+    <div class="card">
+      <h2>Welcome</h2>
+      <p>Hello, I'm <strong>Devasani Bindu</strong> 👋<br>
+      An aspiring <b>Full Stack Developer</b> passionate about building interactive, scalable, and user-friendly applications.</p>
+    </div>
+  </section>
+
+  <!-- === Profile Summary === -->
+  <section id="about" class="fade">
+    <h2>Profile Summary</h2>
+    <div class="card">
+      <p>
+        Motivated and detail-oriented aspiring Full Stack Developer with strong problem-solving skills
+        and a passion for learning new technologies. Proficient in Python, HTML, CSS, JavaScript, and SQL.
+      </p>
+      <p>
+        I enjoy transforming ideas into functional solutions and believe in writing clean, efficient code.
+        I am also a good team player, capable of collaborating effectively while taking initiative when needed.
+      </p>
+    </div>
+  </section>
+
+  <!-- === Skills === -->
+  <section id="skills" class="fade">
+    <h2>Skills</h2>
+    <div class="card tags">
+      <span class="tag">Python</span>
+      <span class="tag">SQL</span>
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">Reactjs</span>
+      
+    </div>
+  </section>
+
+  <!-- === Education === -->
+  <section id="education" class="fade">
+    <h2>Education</h2>
+    <div class="card">
+      <p><strong>B.Tech</strong> – Geethanjali Institute of Science and Technology (2020–2024) — <b>7.09 CGPA</b></p>
+      <p><strong>Intermediate</strong> – Sri Chaitanya Junior College (2018–2020) — <b>7.67 CGPA</b></p>
+      <p><strong>SSC</strong> – Ratnam E.M High School (2017–2018) — <b>8.0 CGPA</b></p>
+    </div>
+  </section>
+
+  <!-- === Projects === -->
+  <section id="projects" class="fade">
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>Python Project</h3>
+      <p><strong>Data Visualization using Matplotlib</strong> – Created charts and graphs to visualize data effectively.</p>
+    </div>
+     <div class="card">
+      <h3>Frontend Projects (Beginner Level)</h3>
+      <p><strong>E-commerce Product Catalogue</strong> – Built a product listing interface using HTML, CSS, and JavaScript.</p>
+	    <p><strong>Weather Application</strong> – Displayed real-time weather data using API integration.</p>
+      <p><strong>To-Do List App</strong> – Created a task management app with add, edit, and delete functionality.</p>
+      </div>
+  
+<div class="card">
+      <h3>MYSQL Projects</h3>
+      <p><strong>College Database Management</strong> – Designed a database to manage students, courses, faculty, and records.</p>
+      <p><strong>Quiz Tracking System</strong> – Stored and tracked quiz questions, answers, and student scores.</p>
+      <p><strong>Inventory Management System</strong> – Managed product stock, orders, and availability.</p>
+      <p><strong>Product Catalogue Database</strong> – Maintained product details like name, price, and category.</p>
+      <p><strong>Hospital Management System</strong> – Managed patients, doctors, staff, and hospital services data.</p>
+    </div>
+  </section>
+
+  <!-- === Internships === -->
+  <section id="internships" class="fade">
+    <h2>Internships</h2>
+    <div class="card">
+      <p><strong>AWS Cloud Virtual Internship</strong> – AICTE EduSkills (May–July 2023)</p>
+      <p>Hands-on experience in AWS services, cloud computing concepts, and deployment models.</p>
+    </div>
+    <div class="card">
+      <p><strong>Embedded Systems with IOT Internship</strong>-Technotran (Jan-April 2024)</p>
+      <p>Completed a 4-month remote internship at Technotran in Embedded Systems & IoT using (ESP32 and Raspberry Pi).</p>
+      <p>Gained basic hands-on knowledge of IoT and embedded concepts.</p>
+    </div>
+  </section>
+   <!-- === Overview / Training === -->
+      <section id="overview" class="fade">
+      <h2>Training</h2>
+      <div class="card">
+      <p>Python Full Stack Training BESANT TECHNOLOGIES(Jun_Nov 2025)</p>
+      </div>
+    </section>
+
+  <!-- === Overview / Description === -->
+  <section id="overview" class="fade">
+    <h2>Description</h2>
+    <div class="card">
+      <p>
+        I am a self-motivated learner who constantly explores new tools and frameworks in full-stack development.
+        My goal is to create applications that are both visually appealing and highly functional.
+      </p>
+      <p>
+        Apart from coding, I actively participate in community campaigns and projects that aim to solve real-world issues.
+        I strongly believe in continuous learning, adaptability, and innovation as the keys to success in the tech industry.
+      </p>
+    </div>
+  </section>
+
+  <!-- === Contact === -->
+  <section id="contact" class="fade">
+    <h2>Contact Information</h2>
+    <div class="card contact">
+      <p><strong>Phone:</strong> 6302913037</p>
+      <p><strong>Email:</strong> <a href="mailto:devasanibindu28@gmail.com">devasanibindu28@gmail.com</a></p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/devasani-bindu-a71459342" target="_blank">Profile</a></p>
+      <p><strong>Location:</strong> Nellore District, Andhra Pradesh, India</p>
+    </div>
+  </section>
+
+  <!-- === Footer === -->
+  <footer>
+    &copy; 2026 Devasani Bindu | Portfolio
+  </footer>
+
+  <!-- === JS (Scroll Animations) === -->
+  <script>
+    const faders = document.querySelectorAll('.fade');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('show');
+      });
+    }, { threshold: 0.2 });
+    faders.forEach(fade => observer.observe(fade));
+  </script>
+</body>
+</html>
